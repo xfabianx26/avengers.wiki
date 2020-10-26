@@ -2,4 +2,4 @@
 
 
 quieres ir a instalar
-[install](install)
+[Install](Install)
